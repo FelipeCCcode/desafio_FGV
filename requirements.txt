@@ -1,0 +1,7 @@
+sentence-transformers==2.7.0
+scikit-learn
+numpy
+pandas
+beautifulsoup4
+tqdm
+unidecode
